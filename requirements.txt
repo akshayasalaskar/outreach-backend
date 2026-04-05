@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+motor
+pymongo
+redis
+google-auth
+PyJWT
+pydantic-settings
+pypdf
+langchain
+langchain-openai
+langgraph
+email-validator
+cryptography
